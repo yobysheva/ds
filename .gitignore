@@ -1,3 +1,6 @@
 /datasets
 /.idea
 /venv
+*.csv
+*.tsv
+*.json
